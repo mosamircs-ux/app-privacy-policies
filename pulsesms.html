@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PulseSMS - Privacy Policy</title>
+<style>:root{--bg:#ffffff;--fg:#1d1d1f;--muted:#5f6368;--accent:#1a73e8;--code:#f1f3f4;--line:#e0e0e0}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#e8eaed;--muted:#9aa0a6;--accent:#8ab4f8;--code:#2a2a2a;--line:#3c4043}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:1.75rem;line-height:1.3}h2{font-size:1.25rem;margin-top:2rem}h3{font-size:1.05rem}
+a{color:var(--accent)}code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-word}hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+li{margin:4px 0}footer{color:var(--muted);font-size:.85rem;margin-top:40px}</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy for PulseSMS</h1>
+<p><strong>Last updated:</strong> December 3, 2026<br>
+<strong>Developer:</strong> Mohamed Samir Amin<br>
+<strong>Package Name:</strong> <code>com.pulsesms.messenger</code><br>
+<strong>Contact Email:</strong> <a href="mailto:mosamircs12101996@gmail.com">mosamircs12101996@gmail.com</a></p>
+<hr>
+<h2>1. Overview</h2>
+<p>PulseSMS ("we", "our", or "the App") is an Android SMS and MMS messaging application. Protecting your privacy is a core principle of PulseSMS. Your personal messages, conversations, and contact details are processed locally on your device and are never uploaded to our servers.</p>
+<p>This Privacy Policy explains what data PulseSMS accesses on your device, what limited data third-party advertising SDKs collect, how permissions are used, and how you can contact us.</p>
+<hr>
+<h2>2. Information Processed Locally on Your Device</h2>
+<p>To operate as your default SMS/MMS messenger, PulseSMS accesses the following data <strong>locally on your Android device only</strong>:</p>
+<ul>
+<li><strong>SMS and MMS Messages:</strong> Read, displayed, composed, scheduled, archived, backed up/exported locally at your explicit request, and sent/received through your mobile carrier.</li>
+<li><strong>Contacts and Phone Numbers:</strong> Used locally to display contact names, profile avatars, and recipient suggestions when composing messages.</li>
+<li><strong>SIM &amp; Carrier State:</strong> Used locally to support Dual-SIM message sending, delivery reports, and MMS configuration.</li>
+</ul>
+<p><strong>Important:</strong> We do <strong>not</strong> collect, transmit, store on external servers, sell, or share the contents of your SMS/MMS messages, contacts, or conversation history with any third party.</p>
+<hr>
+<h2>3. Third-Party Advertising &amp; Analytics (Google AdMob &amp; UMP)</h2>
+<p>PulseSMS displays non-intrusive banner ads powered by <strong>Google AdMob</strong> to keep the app free.</p>
+<p>When displaying ads, the <strong>Google Mobile Ads SDK</strong> and <strong>Google User Messaging Platform (UMP)</strong> may automatically collect and process limited technical and device data, including:</p>
+<ul>
+<li><strong>Advertising ID / Device Identifiers:</strong> Android Advertising ID (<code>AD_ID</code>) and app set IDs used for ad serving, frequency capping, and fraud prevention.</li>
+<li><strong>Diagnostics &amp; Performance Data:</strong> Crash logs, app launch performance, and ad loading telemetry.</li>
+<li><strong>Ad Interaction Data &amp; Coarse IP-Based Region:</strong> Basic interaction events (such as ad impressions and clicks) used for advertising, measurement, and analytics.</li>
+</ul>
+<p>Data transmitted by the Google Mobile Ads SDK is <strong>encrypted in transit</strong> using HTTPS/TLS.</p>
+<p>You can review how Google uses information from apps that use Google services here:<br>
+<a href="https://policies.google.com/technologies/ads">How Google uses information from sites or apps that use our services</a></p>
+<h3>GDPR / EEA, UK &amp; Switzerland Consent</h3>
+<p>Where required by law (such as in the EEA, UK, and Switzerland), PulseSMS uses Google’s <strong>User Messaging Platform (UMP)</strong> to present a consent dialog before requesting ads, allowing you to manage or withdraw your ad personalization preferences. Users outside regulated regions can also reset or delete their Advertising ID or opt out of personalized advertising in Android Settings (<strong>Settings → Privacy / Google → Ads</strong>).</p>
+<hr>
+<h2>4. Android Permissions Explained</h2>
+<p>PulseSMS requests only the permissions required to function as a full-featured SMS/MMS messenger and display ads:</p>
+<ul>
+<li><strong><code>READ_SMS</code>, <code>WRITE_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_SMS</code>, <code>RECEIVE_MMS</code>:</strong> Required to read, send, receive, organize, and manage SMS and MMS messages locally as your default messaging app.</li>
+<li><strong><code>READ_CONTACTS</code>:</strong> Optional permission used locally to display contact names and photos alongside phone numbers.</li>
+<li><strong><code>READ_PHONE_STATE</code>, <code>CALL_PHONE</code>:</strong> Used locally for Dual-SIM identification and optional one-tap calling from a conversation thread.</li>
+<li><strong><code>POST_NOTIFICATIONS</code>:</strong> Displays notifications for incoming SMS/MMS messages.</li>
+<li><strong><code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>:</strong> Ensures user-scheduled messages are delivered accurately at the scheduled time, including after device reboots.</li>
+<li><strong><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>:</strong> Required for sending/receiving carrier MMS attachments and loading Google AdMob banner ads.</li>
+<li><strong><code>com.google.android.gms.permission.AD_ID</code>:</strong> Required on Android 13+ so the Google AdMob SDK can access the Advertising ID in compliance with Google Play policies and user consent settings.</li>
+</ul>
+<hr>
+<h2>5. Data Retention &amp; Deletion</h2>
+<ul>
+<li>All SMS/MMS conversations and scheduled drafts are stored locally on your device. You can delete individual messages, conversations, or uninstall the app at any time to remove app-specific local storage (<code>messages</code> database, preferences). Note that Android’s system Telephony provider manages system SMS storage independently.</li>
+<li>PulseSMS does not maintain developer-hosted user accounts or cloud databases, so there is no remote account profile to store. Inquiries regarding third-party AdMob data can be managed via Google’s My Ad Center and Android Advertising ID settings.</li>
+</ul>
+<hr>
+<h2>6. Target Audience &amp; Children’s Privacy</h2>
+<p>PulseSMS is intended for general audiences aged <strong>18 and over</strong> and is <strong>not</strong> directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+<hr>
+<h2>7. Changes to This Privacy Policy</h2>
+<p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updates will be published at this URL with an updated "Last updated" date.</p>
+<hr>
+<h2>8. Contact Us</h2>
+<p>If you have any questions, privacy inquiries, or support requests regarding PulseSMS, please contact:</p>
+<ul>
+<li><strong>Developer:</strong> Mohamed Samir Amin</li>
+<li><strong>Email:</strong> <a href="mailto:mosamircs12101996@gmail.com">mosamircs12101996@gmail.com</a></li>
+</ul>
+<footer><a href="./">All privacy policies</a></footer>
+</main>
+</body>
+</html>
